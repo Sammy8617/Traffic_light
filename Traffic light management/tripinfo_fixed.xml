@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-04-12 16:50:59 by Eclipse SUMO sumo Version 1.22.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="city1.net.xml"/>
+        <route-files value="city1.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="tripinfo_fixed.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="200"/>
+    </time>
+
+    <report>
+        <verbose value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="60600"/>
+    </traci_server>
+
+</sumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="13" depart="13.00" departLane="-gneE14_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="23.00" arrivalLane="-gneE14_0" arrivalPos="89.60" arrivalSpeed="14.27" duration="10.00" routeLength="84.50" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.61" rerouteNo="0" devices="tripinfo_13" vType="DEFAULT_VEHTYPE" speedFactor="1.09" vaporized=""/>
+    <tripinfo id="90" depart="90.00" departLane="gneE23_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="100.00" arrivalLane="gneE23_0" arrivalPos="89.60" arrivalSpeed="14.12" duration="10.00" routeLength="84.50" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.07" rerouteNo="0" devices="tripinfo_90" vType="DEFAULT_VEHTYPE" speedFactor="1.02" vaporized=""/>
+    <tripinfo id="53" depart="53.00" departLane="-gneE18_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="319.00" arrivalLane="-gneE5_0" arrivalPos="85.60" arrivalSpeed="6.14" duration="266.00" routeLength="275.23" waitingTime="233.00" waitingCount="1" stopTime="0.00" timeLoss="242.75" rerouteNo="0" devices="tripinfo_53" vType="DEFAULT_VEHTYPE" speedFactor="0.90" vaporized=""/>
+    <tripinfo id="56" depart="56.00" departLane="gneE0_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="384.00" arrivalLane="-gneE20_0" arrivalPos="92.80" arrivalSpeed="14.56" duration="328.00" routeLength="275.13" waitingTime="301.00" waitingCount="1" stopTime="0.00" timeLoss="308.88" rerouteNo="0" devices="tripinfo_56" vType="DEFAULT_VEHTYPE" speedFactor="1.09" vaporized=""/>
+    <tripinfo id="369" depart="369.00" departLane="-gneE33_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="396.00" arrivalLane="-gneE32_0" arrivalPos="219.65" arrivalSpeed="14.72" duration="27.00" routeLength="317.90" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="5.94" rerouteNo="0" devices="tripinfo_369" vType="DEFAULT_VEHTYPE" speedFactor="1.13" vaporized=""/>
+    <tripinfo id="404" depart="404.00" departLane="gneE11_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="414.00" arrivalLane="gneE11_0" arrivalPos="92.80" arrivalSpeed="14.76" duration="10.00" routeLength="87.70" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.41" rerouteNo="0" devices="tripinfo_404" vType="DEFAULT_VEHTYPE" speedFactor="1.09" vaporized=""/>
+    <tripinfo id="400" depart="400.00" departLane="-gneE3_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="415.00" arrivalLane="-gneE3_0" arrivalPos="185.60" arrivalSpeed="15.93" duration="15.00" routeLength="180.50" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.90" rerouteNo="0" devices="tripinfo_400" vType="DEFAULT_VEHTYPE" speedFactor="1.19" vaporized=""/>
+    <tripinfo id="412" depart="412.00" departLane="gneE8_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="430.00" arrivalLane="-gneE9_0" arrivalPos="89.60" arrivalSpeed="12.65" duration="18.00" routeLength="184.50" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="3.80" rerouteNo="0" devices="tripinfo_412" vType="DEFAULT_VEHTYPE" speedFactor="0.98" vaporized=""/>
+    <tripinfo id="164" depart="164.00" departLane="gneE3_0" departPos="5.10" departSpeed="0.00" departDelay="0.00" arrival="494.00" arrivalLane="gneE34_0" arrivalPos="85.60" arrivalSpeed="7.78" duration="330.00" routeLength="280.29" waitingTime="298.00" waitingCount="1" stopTime="0.00" timeLoss="310.93" rerouteNo="0" devices="tripinfo_164" vType="DEFAULT_VEHTYPE" speedFactor="1.10" vaporized=""/>
+</tripinfos>
